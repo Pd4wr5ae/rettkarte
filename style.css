@@ -2,3 +2,4 @@ body{font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;max-width:72
 h1{font-size:1.6em}h2{font-size:1.2em;margin-top:1.6em}a{color:#0B3D91}
 @media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#8ab4ff}}
 .small{color:#666;font-size:.9em}
+nav{font-size:.9em;margin:.4em 0 1.2em}section+section{border-top:1px solid #8884;margin-top:2em}
